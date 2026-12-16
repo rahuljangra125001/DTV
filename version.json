@@ -1,8 +1,8 @@
 {
-  "latest_version": "3.8.4",
+  "latest_version": "3.8.5",
   "release_date": "2026-12-16",
   "mandatory": false,
-  "download_url": "https://github.com/rahuljangra125001/DTV/releases/download/v3.8.4/DeltaTerminal_Portable.exe",
-  "sha256": "391a9235811d4eb1c3e1e2607edae2eba8eb4f645576826e337ae0b49e59ca8a",
-  "changelog": "\u2022 True Zero-Click Autonomous Telegram Trading: Added recoverable pre-order state tracking (ignored_manual_mode, blocked_safety_guard, transient_error) so signals automatically execute once Bot Mode or Safety Guardrails clear, backward history scanning past casual chatter on startup, offline edit-date recovery, AuthKeyUnregisteredError AUTH_REQUIRED surfacing, and broader parser formats (BUYING/SELLING, S/L, ENTRY 1/2, SL/TP to price, CLOSE NOW)\n\u2022 Complete Light & Dark Theme Audit Across All Dialogs: Fixed MAC_DIALOG_LIGHT_STYLE aliasing, added unified high-contrast get_dialog_palette Light/Dark tokens, eliminated white QScrollArea viewport/container artifacts and cascading frame borders across SettingsDialog, TradingBotDeck, ModifyPositionSlTpDialog, SessionsDialog, ChartTradeDialog, HotkeysDialog, TradeJournalDialog, UpdateDialog, ConfirmationDialog, LiveOrderPreflightDialog, and FirstRunSetupWizard\n\u2022 Seamless Autonomous Mode Activation: Added 1-click 'Activate Autonomous Zero-Click Trading Mode' toggle inside Settings -> Trading Bot and automatic transient retry reset when switching into Bot Mode"
+  "download_url": "https://github.com/rahuljangra125001/DTV/releases/download/v3.8.5/DeltaTerminal_Portable.exe",
+  "sha256": "e70c55975fbacd2618b4febba51cf89e611e3d29227b5337642328a488fa9792",
+  "changelog": "\u2022 Complete Zero-Lag Delta Market Data Provider: Live /v2/products discovery across all 1,400+ Delta India contracts (Perpetual Futures, Dated Futures, INR Spot Pairs, Move Options, Call & Put Options), keeping Testnet execution PIDs isolated while exposing full Spot/Move/Options charting and Vela search\n\u2022 Multi-Symbol WebSocket & Parallel Candle Paging: Concurrent WebSocket subscriptions for all open/bot/chart positions, complete batched msg['d'] array ticker parsing (zero dropped symbols), and parallel multi-page candle fetching\n\u2022 Dynamic R Live Ratchet & Recovery Hardening: Registers recovered positions in DynamicRMarketMonitor on startup, unlocks stage locks for retry on transient API errors without tight-loop recursion, and auto-subscribes WebSocket tickers for autonomous bot positions"
 }
