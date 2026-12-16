@@ -1,8 +1,8 @@
 {
-  "latest_version": "3.8.5",
+  "latest_version": "3.9.0",
   "release_date": "2026-12-16",
   "mandatory": false,
-  "download_url": "https://github.com/rahuljangra125001/DTV/releases/download/v3.8.5/DeltaTerminal_Portable.exe",
-  "sha256": "e70c55975fbacd2618b4febba51cf89e611e3d29227b5337642328a488fa9792",
-  "changelog": "\u2022 Complete Zero-Lag Delta Market Data Provider: Live /v2/products discovery across all 1,400+ Delta India contracts (Perpetual Futures, Dated Futures, INR Spot Pairs, Move Options, Call & Put Options), keeping Testnet execution PIDs isolated while exposing full Spot/Move/Options charting and Vela search\n\u2022 Multi-Symbol WebSocket & Parallel Candle Paging: Concurrent WebSocket subscriptions for all open/bot/chart positions, complete batched msg['d'] array ticker parsing (zero dropped symbols), and parallel multi-page candle fetching\n\u2022 Dynamic R Live Ratchet & Recovery Hardening: Registers recovered positions in DynamicRMarketMonitor on startup, unlocks stage locks for retry on transient API errors without tight-loop recursion, and auto-subscribes WebSocket tickers for autonomous bot positions"
+  "download_url": "https://github.com/rahuljangra125001/DTV/releases/download/v3.9.0/DeltaTerminal_Portable.exe",
+  "sha256": "efab70c08565f093640f3ca5d61bbae90001ceaba7b674a23d5aea2753ac49ac",
+  "changelog": "\u2022 Always-On Trading Bot Across Manual & Background Modes: Switching UI to Manual Mode, browsing Trading History, or minimizing/closing to the System Tray keeps the autonomous Trading Bot & Dynamic R ratchet running continuously until explicitly stopped via Stop Bot\n\u2022 PyInstaller OneFile OTA Updater Fix: Strips _PYI_* / _MEIPASS* bootloader environment variables, waits for parent bootloader PID & DarkShadow processes before atomic binary replacement, eliminating parent-process lock errors on self-update\n\u2022 Background Reliability Upgrade: System Tray cockpit controls, Windows SetThreadExecutionState keep-awake guard while bot is live, single-instance tray-restore IPC, and zero-lag chart repaint skipping when hidden"
 }
