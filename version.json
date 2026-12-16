@@ -1,8 +1,8 @@
 {
-  "latest_version": "3.8.2",
-  "release_date": "2026-11-25",
+  "latest_version": "3.8.3",
+  "release_date": "2026-12-16",
   "mandatory": false,
-  "download_url": "https://github.com/rahuljangra125001/DTV/releases/download/v3.8.2/DeltaTerminal_Portable.exe",
-  "sha256": "3e7f60e2f9020a0d7607ccf759d2591f75e270e7bfe17a473086303331480172",
-  "changelog": "\u2022 Strict Fail-Closed Position Close & Panic De-Risk: Enforces 6-step protocol (cancel orders, verify order state, verify exchange positions, submit reduce_only=True, confirm flat post-close) and keeps unresolved/partial positions visible\n\u2022 Authoritative Order Routing & Limit Execution Semantics: Isolates Testnet orders under exchange authority, preserves Live limit_price/is_stop_entry, and enforces bid/ask quote fills (ask <= limit Buy, bid >= limit Sell) with depth-based partial fills in Paper mode\n\u2022 India Production Market-Data Isolation: Restricts public WebSocket failover to wss://public-socket.india.delta.exchange with trades/ob_l2/ticker subscriptions and distinguishes Production market data from Demo/Live execution & account scope\n\u2022 Complete Vela Chart Workspace Persistence: Fixed WebChannel bridge handshake (on_bridge_ready/on_page_ready), Clear All & legend removal across restarts, Pine/native parameter & visibility fidelity, multi-chart independent visible_range, and 7-stage SHA-256 verification"
+  "download_url": "https://github.com/rahuljangra125001/DTV/releases/download/v3.8.3/DeltaTerminal_Portable.exe",
+  "sha256": "cb8212463290ab0b6cbde39f255bf3c8d31f7169cc7a38ac1d50c5e0092666f8",
+  "changelog": "\u2022 Low-Latency API Pipeline & Parallel Signal Execution: Added SafeCache error exclusion, mode-isolated scheduler keys, async candle caching/coalescing (~0ms warm hits), parallel pre-trade balance/position/ticker/candle fetching, and non-blocking Telegram alerts (~410ms pre-trade vs 3.4s serial)\n\u2022 Authoritative Delta Cancel-All Fix: Sends explicit cancel_limit_orders=True, cancel_stop_orders=True, and contract_types/product_id on DELETE /v2/orders/all so Emergency Exit and CLOSE ALL always cancel resting orders cleanly\n\u2022 Live Testnet Dynamic R Ratchet Execution: Enabled real Delta Testnet SL order amendment in DeltaBracketManager when Testnet API credentials exist, parallelized position/order bracket inspection, and resolved inline Demo paper position SL safety checks\n\u2022 Trading Bot & Cockpit Enhancements: Added direct Telegram chat entity resolution without blocking get_dialogs startup scans, SQLite WAL stats TTL cache, idempotent stop cleanup, live mark-seeded simulator presets (BTC/ETH/SOL), execution latency telemetry, and WS reconciler debouncing"
 }
