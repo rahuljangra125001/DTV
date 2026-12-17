@@ -1,8 +1,8 @@
 {
-  "latest_version": "3.10.0",
-  "release_date": "2026-12-16",
+  "latest_version": "4.0.0",
+  "release_date": "2026-12-17",
   "mandatory": false,
-  "download_url": "https://github.com/rahuljangra125001/DTV/releases/download/v3.10.0/DeltaTerminal_Portable.exe",
-  "sha256": "16b4c674f3c255f85b7ba8bf6fb7080d69050435f464dc7aaa685a2e8ed4391f",
-  "changelog": "\u2022 Chart Image Signal Vision Engine: Automatically evaluates Telegram chart screenshots (with or without captions) using TradingView Box Geometry CV + pre-warmed native Windows WinRT OCR + optional Gemini / Groq / Local Vision AI with live mark-price sanity guard and 1-click ChartImg Simulator tester\n\u2022 Autonomous Ongoing Trade Management: Supports 'Book the profit 80%', 'SL set to break-even', combined partial-close + fee-adjusted break-even, simultaneous 'Amend SL ... and TP ...', and pending order cancellation\u2014automatically disambiguating single open positions & replies, resizing remaining exchange brackets, and syncing Dynamic R\n\u2022 Sub-Second Concurrent Telegram Watcher: Parallel multi-chat polling, pre-warmed persistent OCR host (~480ms image parse), and optional Vision AI settings in Settings -> Trading Bot"
+  "download_url": "https://github.com/rahuljangra125001/DTV/releases/download/v4.0.0/DeltaTerminal_Portable.exe",
+  "sha256": "4d1a054646a6614207c5d1d528edf45937730106ce8bbc87cb7932431e9fea09",
+  "changelog": "\u2022 Dark Shadow Cloud 24/7 Architecture: Oracle Ubuntu ARM64 headless execution backend, FastAPI REST + WebSocket Control Hub, JWT + rotating device refresh tokens, TOTP MFA, command idempotency, single-leader lock, and server-side AES-256-GCM credentials vault\n\u2022 Responsive Multi-Device Web / PWA Portal: Control your 24/7 bot, inspect live positions & Dynamic-R milestones, book partial profit / BE, sign in Telegram remotely, and analyze chart screenshots from Android, iPhone, macOS, or Windows browsers\n\u2022 Windows Desktop Cloud Remote Mode & Linux Tesseract Chart OCR: Connect DTV Desktop seamlessly to the 24/7 Oracle Cloud backend without duplicate local Telegram sessions\n\u2022 Vela Chart & Indicators Studio Fixes: Fixed click capture blocker inside Indicators Studio, restored full navigation & apply across all 12 categories (Built-in Basic, Order Flow, Discover, My Scripts, Pine Studio), chart symbol/timeframe host sync, all-popup bracket suppression, and right price-axis pass-through"
 }
