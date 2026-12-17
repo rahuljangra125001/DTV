@@ -1,8 +1,8 @@
 {
-  "latest_version": "4.0.0",
+  "latest_version": "4.1.0",
   "release_date": "2026-12-17",
   "mandatory": false,
-  "download_url": "https://github.com/rahuljangra125001/DTV/releases/download/v4.0.0/DeltaTerminal_Portable.exe",
-  "sha256": "4d1a054646a6614207c5d1d528edf45937730106ce8bbc87cb7932431e9fea09",
-  "changelog": "\u2022 Dark Shadow Cloud 24/7 Architecture: Oracle Ubuntu ARM64 headless execution backend, FastAPI REST + WebSocket Control Hub, JWT + rotating device refresh tokens, TOTP MFA, command idempotency, single-leader lock, and server-side AES-256-GCM credentials vault\n\u2022 Responsive Multi-Device Web / PWA Portal: Control your 24/7 bot, inspect live positions & Dynamic-R milestones, book partial profit / BE, sign in Telegram remotely, and analyze chart screenshots from Android, iPhone, macOS, or Windows browsers\n\u2022 Windows Desktop Cloud Remote Mode & Linux Tesseract Chart OCR: Connect DTV Desktop seamlessly to the 24/7 Oracle Cloud backend without duplicate local Telegram sessions\n\u2022 Vela Chart & Indicators Studio Fixes: Fixed click capture blocker inside Indicators Studio, restored full navigation & apply across all 12 categories (Built-in Basic, Order Flow, Discover, My Scripts, Pine Studio), chart symbol/timeframe host sync, all-popup bracket suppression, and right price-axis pass-through"
+  "download_url": "https://github.com/rahuljangra125001/DTV/releases/download/v4.1.0/DeltaTerminal_Portable.exe",
+  "sha256": "6fcda14ff34dd8c7b2e218d524a96c5a9196deb180e16e0481890986a64a1ce8",
+  "changelog": "\u2022 macOS Trading Bot Dashboard & Separate Telegram Chat History: Segmented Dashboard | Chat History view with group filter, live keyword search, Signals-Only pill filter, clipboard Copy, and 1-click Load -> Inspector\n\u2022 Top-Pinned BTCUSD, ETHUSD & PAXGUSD Everywhere: Instant access across Coin Switcher Pills, Symbol Search Dialog, Chart Selector, and Trading History filters\n\u2022 Streamlined Entry & Exit Price Trading History: Replaced noisy Type and Details/Reason columns with O(1) FIFO-matched Entry Price & Exit Price across Orders, Executed Fills, and Positions Drawer (with full Light & Dark mode contrast)\n\u2022 Blazing-Fast Engine & UI Batching: SQLite WAL tuning & indexes, O(1) product catalog caching, zero-overhead config polling, and batched Qt table/chat rendering"
 }
