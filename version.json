@@ -1,8 +1,8 @@
 {
-  "latest_version": "4.1.1",
+  "latest_version": "4.2.0",
   "release_date": "2026-12-18",
   "mandatory": false,
-  "download_url": "https://github.com/rahuljangra125001/DTV/releases/download/v4.1.1/DeltaTerminal_Portable.exe",
-  "sha256": "9c6bdecf9f1dd76109846c47e630174a80965e4befafd37d855b1d843426ad27",
-  "changelog": "\u2022 Precision Multi-Format Signal Parser: Accurate extraction across Cornix multi-line entries/targets, emoji-decorated blocks, arrow updates (-> / \u2192), k/m shorthand, GOLD/XAUUSD -> PAXGUSD aliases, and noise-immune symbol/side detection ('Short term', #SCALP, RR ratios)\n\u2022 Exact Order Execution Fidelity: Honors breakout Stop-Entry (BUY ABOVE / SELL BELOW via stop_loss_order trigger), explicit LIMIT orders without market conversion, nearest-edge entry zone pricing, and string/Decimal tick_size safe quantization\n\u2022 Upgraded Contradictory SL & Breakout Validation: Defends breakout stop entries from false invalidated-SL blocks while strictly rejecting contradictory SL/Entry geometry\n\u2022 Verified Regression & IPC Hardening: Deterministic Qt local-socket test synchronization + full parser/execution fidelity test coverage"
+  "download_url": "https://github.com/rahuljangra125001/DTV/releases/download/v4.2.0/DeltaTerminal_Portable.exe",
+  "sha256": "3e33149681161c4770cf52957637a19fe9e0a03a430665ce897dbc2d1e267281",
+  "changelog": "\u2022 Live Streaming FVG & Order Block Stability: Prevents PineTS var-array rollback desync and live-tick box eviction so FVG/iFVG & OB indicators stay rock-solid indefinitely across WebSocket ticks, bar closes, and timeframe switches\n\u2022 Workspace Bloat Elimination & WebGL Resilience: Fixes 3-second periodic hash-miss saves (preserving indicators before hashing), compacts historical workspace revisions cleanly, and adds automatic Canvas2D fallback on WebGL context loss\n\u2022 Exact Entry/SL/TP Parser & Order Fidelity: Hardens Markdown/Unicode/spaced-thousands/multi-coin/inline numbered TP parsing and guarantees single-entry trades always submit exact Limit orders without uncontrolled market slippage\n\u2022 Chart Image Vision Accuracy: Fixes horizontal-line subpane misdetection, filters live Y-axis candle countdown badges, repairs dropped integer-axis decimals, and preserves partial-caption Entry/SL/TP/zone enrichment"
 }
