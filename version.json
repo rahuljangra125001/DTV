@@ -1,8 +1,8 @@
 {
-  "latest_version": "4.1.0",
-  "release_date": "2026-12-17",
+  "latest_version": "4.1.1",
+  "release_date": "2026-12-18",
   "mandatory": false,
-  "download_url": "https://github.com/rahuljangra125001/DTV/releases/download/v4.1.0/DeltaTerminal_Portable.exe",
-  "sha256": "6fcda14ff34dd8c7b2e218d524a96c5a9196deb180e16e0481890986a64a1ce8",
-  "changelog": "\u2022 macOS Trading Bot Dashboard & Separate Telegram Chat History: Segmented Dashboard | Chat History view with group filter, live keyword search, Signals-Only pill filter, clipboard Copy, and 1-click Load -> Inspector\n\u2022 Top-Pinned BTCUSD, ETHUSD & PAXGUSD Everywhere: Instant access across Coin Switcher Pills, Symbol Search Dialog, Chart Selector, and Trading History filters\n\u2022 Streamlined Entry & Exit Price Trading History: Replaced noisy Type and Details/Reason columns with O(1) FIFO-matched Entry Price & Exit Price across Orders, Executed Fills, and Positions Drawer (with full Light & Dark mode contrast)\n\u2022 Blazing-Fast Engine & UI Batching: SQLite WAL tuning & indexes, O(1) product catalog caching, zero-overhead config polling, and batched Qt table/chat rendering"
+  "download_url": "https://github.com/rahuljangra125001/DTV/releases/download/v4.1.1/DeltaTerminal_Portable.exe",
+  "sha256": "9c6bdecf9f1dd76109846c47e630174a80965e4befafd37d855b1d843426ad27",
+  "changelog": "\u2022 Precision Multi-Format Signal Parser: Accurate extraction across Cornix multi-line entries/targets, emoji-decorated blocks, arrow updates (-> / \u2192), k/m shorthand, GOLD/XAUUSD -> PAXGUSD aliases, and noise-immune symbol/side detection ('Short term', #SCALP, RR ratios)\n\u2022 Exact Order Execution Fidelity: Honors breakout Stop-Entry (BUY ABOVE / SELL BELOW via stop_loss_order trigger), explicit LIMIT orders without market conversion, nearest-edge entry zone pricing, and string/Decimal tick_size safe quantization\n\u2022 Upgraded Contradictory SL & Breakout Validation: Defends breakout stop entries from false invalidated-SL blocks while strictly rejecting contradictory SL/Entry geometry\n\u2022 Verified Regression & IPC Hardening: Deterministic Qt local-socket test synchronization + full parser/execution fidelity test coverage"
 }
